@@ -1,0 +1,16 @@
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\bin\Debug\net8.0-windows\LabWork4.exe
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\bin\Debug\net8.0-windows\LabWork4.deps.json
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\bin\Debug\net8.0-windows\LabWork4.runtimeconfig.json
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\bin\Debug\net8.0-windows\LabWork4.dll
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\bin\Debug\net8.0-windows\LabWork4.pdb
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\obj\Debug\net8.0-windows\LabWork4.Form1.resources
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\obj\Debug\net8.0-windows\LabWork4.csproj.GenerateResource.cache
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\obj\Debug\net8.0-windows\LabWork4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\obj\Debug\net8.0-windows\LabWork4.AssemblyInfoInputs.cache
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\obj\Debug\net8.0-windows\LabWork4.AssemblyInfo.cs
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\obj\Debug\net8.0-windows\LabWork4.csproj.CoreCompileInputs.cache
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\obj\Debug\net8.0-windows\LabWork4.dll
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\obj\Debug\net8.0-windows\refint\LabWork4.dll
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\obj\Debug\net8.0-windows\LabWork4.pdb
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\obj\Debug\net8.0-windows\LabWork4.genruntimeconfig.cache
+C:\Users\dasha\source\repos\ta\laba1\LabWork4\LabWork4\obj\Debug\net8.0-windows\ref\LabWork4.dll

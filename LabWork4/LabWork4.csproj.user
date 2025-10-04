@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Ball.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BaseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Octagon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Program.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Square.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Wave.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
